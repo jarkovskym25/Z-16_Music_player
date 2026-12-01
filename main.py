@@ -6,7 +6,7 @@ pygame.init()
 pygame.mixer.init()
 
 # Načtení hudby
-pygame.mixer.music.load("songs/sample-10kb.mp3")
+pygame.mixer.music.load("songs/ceeyamusic-ceeya-tierversuche-prod-by-lexnour-221559.mp3")
 pygame.mixer.music.set_volume(1.0)
 
 # Spuštění přehrávánírr
