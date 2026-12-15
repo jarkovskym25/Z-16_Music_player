@@ -6,7 +6,7 @@ from pathlib import Path
 # Proměnná SDL musí být nastavena PŘED importem pygame.
 # Pokud DirectSound na daném počítači nefunguje, lze tento řádek zakomentovat
 # a nechat pygame vybrat výchozí zvukový ovladač.
-os.environ.setdefault("SDL_AUDIODRIVER", "directsound")
+
 
 import pygame
 from mutagen import File as MutagenFile
